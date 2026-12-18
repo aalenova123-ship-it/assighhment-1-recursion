@@ -1,3 +1,4 @@
+
 #include <iostream>
 #include <vector>
 using namespace std;
@@ -29,10 +30,11 @@ int main() {
 
     vector<int> a(n);
 
-    for (int i = 0; i < n; i++)
+    for (int i = 0; i < n; i++) {
         cin >> a[i];
+    }
 
-    cout << findMax(a, 0) << endl;
+    cout << "Maximum: " << findMax(a, 0) << endl;
     cout << "Calls: " << calls << endl;
 
     return 0;
